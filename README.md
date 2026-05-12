@@ -11,6 +11,7 @@ Welcome to the official documentation for **GPCRsclass**, a computational tool d
 Bhasin, M., & Raghava, G. P. S. (2005). 
 **GPCRsclass: a web tool for the classification of amine type of G-protein-coupled receptors.** *Nucleic Acids Research*, 33(Web Server issue), W143-W147. 
 [https://doi.org/10.1093/nar/gki351](https://doi.org/10.1093/nar/gki351)
+Zenodo:-(https://doi.org/10.5281/zenodo.20140220)
 
 ---
 
